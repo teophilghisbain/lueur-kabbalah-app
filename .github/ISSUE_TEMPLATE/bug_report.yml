@@ -1,0 +1,38 @@
+name: Bug report / Signaler un bug
+description: Something does not work as expected. English or French, as you prefer.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens? / Que se passe-t-il ?
+      description: Also say what you expected instead. Remove anything private from screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Étapes pour reproduire
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model / Version de macOS et modèle de Mac
+      placeholder: macOS 27.2, MacBook Air M3
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lueur version or commit / Version ou commit de Lueur
+      placeholder: Output of "git rev-parse --short HEAD"
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else? / Autre chose ?
+      description: Number of displays, full-screen apps, the message at the bottom of the Lueur menu…

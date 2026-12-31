@@ -1,0 +1,29 @@
+name: Phrase or translation / Phrase ou traduction
+description: Suggest a phrase, correct one, or offer a translation. No coding needed.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - New phrase / Nouvelle phrase
+        - Correction
+        - Translation / Traduction
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Text / Texte
+      description: 70 characters at most per phrase. For a correction, quote the current phrase too.
+    validations:
+      required: true
+  - type: input
+    id: letters
+    attributes:
+      label: Hebrew letters and meaning (optional) / Lettres hébraïques et sens (facultatif)
+  - type: input
+    id: source
+    attributes:
+      label: Source, if it is a quotation / Source, s'il s'agit d'une citation

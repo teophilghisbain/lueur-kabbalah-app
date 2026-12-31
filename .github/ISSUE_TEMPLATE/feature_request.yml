@@ -1,0 +1,22 @@
+name: Feature idea / Proposer une idée
+description: Suggest an improvement. English or French, as you prefer.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What need would this meet? / À quel besoin cela répond-il ?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you have in mind? / Qu'imaginez-vous ?
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to work on this. / J'aimerais y travailler.
